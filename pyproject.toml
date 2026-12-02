@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobwatch"
+version = "0.1.0"
+description = "A standard-library-only pipeline for monitoring job listings and emailing scored changes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+jobwatch = "jobwatch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["jobwatch*"]
+exclude = ["tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

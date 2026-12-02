@@ -1,0 +1,31 @@
+{
+  "keywords": [
+    "数据",
+    "标注",
+    "Python",
+    "Agent",
+    "模型",
+    "文本"
+  ],
+  "default_threshold": 25,
+  "snapshot_retention": 30,
+  "display_name": "招聘监控",
+  "out": ".demo-data",
+  "source": {
+    "type": "jsonfile",
+    "path": "sample_listings.json"
+  },
+  "scoring": {
+    "type": "none",
+    "profile_path": null,
+    "min_stars": 7
+  },
+  "notify": {
+    "channel": "stdout"
+  },
+  "digest": {
+    "enabled": false,
+    "min_rate": 50,
+    "max_applicants": 100
+  }
+}
